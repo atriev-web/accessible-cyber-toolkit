@@ -27,9 +27,9 @@ export const contactSections: ContactSection[] = [
     entries: [
       {
         id: 'cicc',
-        name: 'Cybercrime Investigation and Coordinating Center (CICC)',
+        name: 'Cybercrime Investigation and Coordinating Center (CICC) & Inter-Agency Response Center (I-ARC)',
         description:
-          'The Cybercrime Investigation and Coordinating Center (CICC) is the central coordinating body for cybercrime complaints and referrals under the Department of Information and Communications Technology (DICT). It helps receive, coordinate, and forward cybercrime reports to the proper agencies for investigation and action.',
+          'The Cybercrime Investigation and Coordinating Center (CICC) is the central coordinating body for cybercrime complaints and referrals under the Department of Information and Communications Technology (DICT). Through the Inter-Agency Response Center (I-ARC), it helps receive, coordinate, and forward reports of online scams and cybercrimes to the proper agencies for investigation and action. Hotline 1326 is available 24/7.',
         logoSrc: 'logos/CICC.jpg',
         links: [
           {
@@ -43,7 +43,31 @@ export const contactSections: ContactSection[] = [
             href: 'https://www.cicc.gov.ph/',
             type: 'website',
           },
-          { label: 'Hotline: 1326', href: 'tel:1326', type: 'phone', showQr: true },
+          {
+            label: 'Report via CICC Messenger',
+            href: 'https://www.facebook.com/CICCgovph',
+            type: 'social',
+            showQr: true,
+          },
+          { label: 'Hotline: 1326 (24/7)', href: 'tel:1326', type: 'phone', showQr: true },
+          {
+            label: 'I-ARC Smart: 0947 714 7105',
+            href: 'tel:+639477147105',
+            type: 'phone',
+          },
+          {
+            label: 'I-ARC Globe: 0966 976 5971',
+            href: 'tel:+639669765971',
+            type: 'phone',
+          },
+          {
+            label: 'I-ARC DITO: 0991 481 4225',
+            href: 'tel:+639914814225',
+            type: 'phone',
+          },
+        ],
+        bullets: [
+          'Walk-in reports are accepted at the CICC Action Center: Studio 7, EDSA corner Scout Borromeo, Quezon City.',
         ],
       },
       {
@@ -114,8 +138,18 @@ export const contactSections: ContactSection[] = [
             href: 'https://www.facebook.com/DOJOfficeofCybercrime',
             type: 'social',
           },
-          { label: '+63 2 8524 8216', href: 'tel:+63285248216', type: 'phone' },
+          {
+            label: '(+632) 8523 8481',
+            href: 'tel:+63285238481',
+            type: 'phone',
+            showQr: true,
+          },
+          { label: '(+632) 523 8482', href: 'tel:+6325238482', type: 'phone' },
+          { label: '(+632) 523 6826', href: 'tel:+6325236826', type: 'phone' },
           { label: 'cybercrime@doj.gov.ph', href: 'mailto:cybercrime@doj.gov.ph', type: 'email' },
+        ],
+        bullets: [
+          'Call these numbers for cybercrime incident reporting and guidance.',
         ],
       },
       {

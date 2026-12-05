@@ -39,7 +39,16 @@ export default function ContactsPage() {
             Emergency: <a href="tel:911">911</a>
           </li>
           <li>
-            Cybercrime, CICC: <a href="tel:1326">1326</a>
+            Cybercrime, CICC / I-ARC hotline (24/7): <a href="tel:1326">1326</a>
+          </li>
+          <li>
+            I-ARC Smart: <a href="tel:+639477147105">0947 714 7105</a>
+          </li>
+          <li>
+            I-ARC Globe: <a href="tel:+639669765971">0966 976 5971</a>
+          </li>
+          <li>
+            I-ARC DITO: <a href="tel:+639914814225">0991 481 4225</a>
           </li>
           <li>
             Lost phone, text spam, and telecom complaints, NTC: <a href="tel:1682">1682</a>
@@ -49,9 +58,11 @@ export default function ContactsPage() {
           </li>
         </ul>
         <p>
-          Save these numbers in your phone while you have signal. You may also go to the nearest
-          police station and ask for the Anti-Cybercrime Group. If you cannot call, ask a trusted
-          family member, friend, barangay official, or teacher to call for you.
+          Save these numbers in your phone while you have signal. You can also report through CICC
+          Messenger, walk in to the CICC Action Center at Studio 7, EDSA corner Scout Borromeo,
+          Quezon City, or go to the nearest police station and ask for the Anti-Cybercrime Group. If
+          you cannot call, ask a trusted family member, friend, barangay official, or teacher to call
+          for you.
         </p>
       </section>
 
